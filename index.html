@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pokémon Living Dex Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Pokémon Living Dex Tracker</h1>
+
+    <div class="top-controls">
+      <input type="text" id="searchBox" placeholder="Search Pokémon...">
+
+      <select id="filterSelect">
+        <option value="all">All Pokémon</option>
+        <option value="owned">Owned</option>
+        <option value="missing">Missing</option>
+      </select>
+
+      <button id="exportBtn">Export Save</button>
+      <button id="importBtn">Import Save</button>
+      <input type="file" id="importFile" hidden>
+    </div>
+
+    <div class="progress-section">
+      <h3 id="progressText">Loading Pokémon...</h3>
+
+      <div class="progress-bar">
+        <div id="progressFill" class="progress-fill"></div>
+      </div>
+    </div>
+
+    <div id="pokemonGrid" class="pokemon-grid"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
